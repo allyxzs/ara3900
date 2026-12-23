@@ -1,0 +1,10 @@
+name: ara3900
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Budget Compass — financial planner for monthly budget with adjustable goals, deadlines and priorities (ARA 3900, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3900:
+    main: src/main.cr
